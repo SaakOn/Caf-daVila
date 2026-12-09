@@ -1,0 +1,161 @@
+body {
+    font-family: times new roman, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+   display: flex;
+   justify-content: space-between;
+   border-left:20px solid #401F18;
+}
+
+tamanhotela {
+    width: 1500px;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.IntroEscura {
+    background-color: #401F18;
+    color: #fff;
+    padding: 0px;
+}
+
+.nadireita {
+    display: flex;
+    justify-content: flex-end;
+    
+}
+
+.naesquerda {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.estilogrande {
+    font-size: -webkit-xxx-large;
+    font-weight: bold;
+    color:#2D1003;
+}
+
+.margens {
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.estilopequeno {
+    font-size: 22px;
+    font-weight: bold;
+    color:#2D1003;
+}
+
+.background2 {
+    background-color: #F6E8DB;
+    padding: 0px;
+    margin: 0px;
+}
+
+.background3 {
+    background-color: #EBC5A2;
+    padding: 0px;
+    margin-top: 20px;
+    padding-bottom: 20px;
+}
+
+.background5 {
+    background-color: #97462F;
+    color:white;
+    padding: 0px;
+    margin: 0px;
+    margin-top: 20px;
+    padding-top: 1px;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+.background6 {
+    background-color: #311912;
+    color:white;
+    text-align: center;
+    padding: 0px;
+    margin: 0px;
+    padding-bottom: 20px;
+}
+
+.button {
+    width: 120px;
+    padding: 5px;
+    border-radius: 2px;
+    border: 0px;
+    background-color: #A14320;
+    color:white;
+    margin-bottom: 25px;
+}
+
+.espaços {
+    gap: 10px;
+    padding-right: 10px;
+}
+
+.espaçosmenores {
+    gap: 0px;
+    padding-bottom: 0px;
+    margin: 0px;
+}
+
+.espaçosmenores2 {
+    gap: 0px;
+    padding-bottom: 20px;
+    padding-top: 0px;
+    margin: 0px;
+}
+
+.colunas {
+    display: flex;
+    flex-direction: column;
+    border: 0px;
+}
+
+.centralizado {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imgmaior {
+    width: 300px;
+    height: 200px;
+    align-items: center;
+    align-content: center;
+    border-radius: 20px;
+}
+
+.imgmenor {
+    width: 200px;
+    border-radius: 10px;
+    
+}
+
+.menosborda {
+    border-top: 0px;
+}
+
+.colunas {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #3f2719;
+    border-radius: 10px;
+    background-color: #FCF8F5;
+}
+
+.nomenascolunas {
+    padding-left: 7px;
+}
+
+.todascolunas {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
