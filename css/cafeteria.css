@@ -17,6 +17,12 @@ tamanhotela {
     justify-content: center;
 }
 
+.container-fixo {
+  width: 1000px;       
+  margin: 0 auto;      
+  box-sizing: border-box; 
+}
+
 .IntroEscura {
     background-color: #401F18;
     color: #fff;
@@ -51,6 +57,35 @@ tamanhotela {
     color:#2D1003;
 }
 
+.estilograndeb5 {
+    font-weight: bold;
+    color:#FBEFE5;
+    font-size: -webkit-xxx-large;
+    margin: 0px;
+    margin-top: 20px;
+}
+
+.estilopequeno5 {
+    font-size: 20px;
+    color:#FBEFE5;
+    padding: 0px;
+    margin-top: 10px;
+    margin-bottom: 2px;
+}
+
+.estiloextrapequeno5 {
+    font-size: 18px;
+    font-weight:lighter;
+    color:#FBEFE5;
+    padding: 0px;
+    margin-top: 0px;
+    margin-bottom: 18px;
+}
+
+.font5 {
+     font-family: Arial, Helvetica, sans-serif
+}
+
 .background2 {
     background-color: #F6E8DB;
     padding: 0px;
@@ -64,12 +99,19 @@ tamanhotela {
     padding-bottom: 20px;
 }
 
+.background4 {
+    background-color: #FAF3EC;
+    padding-top: 8px;
+    padding-bottom: 25px;
+    margin-bottom: 0px;
+}
+
 .background5 {
     background-color: #97462F;
     color:white;
     padding: 0px;
     margin: 0px;
-    margin-top: 20px;
+    margin-top: 0px;
     padding-top: 1px;
     padding-bottom: 10px;
     text-align: center;
@@ -81,7 +123,7 @@ tamanhotela {
     text-align: center;
     padding: 0px;
     margin: 0px;
-    padding-bottom: 20px;
+    padding-bottom: 0px;
 }
 
 .button {
@@ -112,11 +154,6 @@ tamanhotela {
     margin: 0px;
 }
 
-.colunas {
-    display: flex;
-    flex-direction: column;
-    border: 0px;
-}
 
 .centralizado {
     display: flex;
@@ -134,8 +171,8 @@ tamanhotela {
 
 .imgmenor {
     width: 200px;
-    border-radius: 10px;
-    
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
 }
 
 .menosborda {
@@ -145,7 +182,7 @@ tamanhotela {
 .colunas {
     display: flex;
     flex-direction: column;
-    border: 1px solid #3f2719;
+    border: 1px solid #e4d7cc;
     border-radius: 10px;
     background-color: #FCF8F5;
 }
